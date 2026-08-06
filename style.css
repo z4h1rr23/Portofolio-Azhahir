@@ -1080,22 +1080,7 @@ img {
     font-size: 0.92rem;
 }
 
-.toast {
-    position: fixed;
-    bottom: 32px;
-    right: 32px;
-    padding: 16px 28px;
-    background: var(--bg-card);
-    border: 1px solid var(--accent);
-    border-radius: var(--radius-sm);
-    color: var(--accent);
-    font-weight: 600;
-    font-size: 0.9rem;
-    box-shadow: var(--shadow-lg);
-    transform: translateY(120%);
-    transition: var(--transition);
-    z-index: 9999;
-}
+
 
 .toast.show {
     transform: translateY(0);
@@ -1168,8 +1153,8 @@ img {
 /* ==================== BACK TO TOP ==================== */
 .back-to-top {
     position: fixed;
-    bottom: 32px;
-    right: 32px;
+    bottom: 8px;
+    right: 15px;
     width: 48px;
     height: 48px;
     background: var(--gradient-accent);
